@@ -1,59 +1,201 @@
+
 /* SPDX-License-Identifier: GPL-2.0 */
+
+/* =========================================
+   MENU HEADER
+   ========================================= */
+
+.alg-menu-title {
+    font-size: 14px;
+    font-weight: 700;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.alg-status-item {
+    padding: 5px 12px 7px;
+}
+
 .alg-status {
-  font-size: 11px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.78);
-  padding: 2px 0;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.78);
+    padding: 3px 0;
 }
 
 .alg-status.alg-error {
-  color: #ff8a9b;
+    color: #ff8a9b;
 }
 
+
+/* =========================================
+   SECTION LAYOUT
+   ========================================= */
+
+.alg-section-item {
+    padding: 8px 12px;
+}
+
+.alg-section-title {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.58);
+    padding-bottom: 5px;
+}
+
+
+/* =========================================
+   COLOR GRID
+   ========================================= */
+
 .alg-color-grid {
-  spacing: 6px;
-  padding: 4px 0 2px;
+    spacing: 9px;
+    padding: 5px 0;
 }
 
 .alg-color-row {
-  spacing: 8px;
+    spacing: 12px;
 }
 
 .alg-color-button {
-  width: 26px;
-  height: 26px;
-  min-width: 26px;
-  min-height: 26px;
-  border: 2px solid rgba(255, 255, 255, 0.16);
-  border-radius: 999px;
-  transition-duration: 120ms;
+    width: 29px;
+    height: 29px;
+    min-width: 29px;
+    min-height: 29px;
+
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+
+    transition-duration: 120ms;
 }
 
 .alg-color-button:hover {
-  border-color: rgba(255, 255, 255, 0.7);
+    border-color: rgba(255, 255, 255, 0.85);
 }
 
 .alg-color-button:focus {
-  border-color: #3584e4;
-  box-shadow: 0 0 0 2px rgba(53, 132, 228, 0.35);
+    border-color: #3584e4;
+    box-shadow: 0 0 0 2px rgba(53, 132, 228, 0.35);
 }
 
 .alg-color-button.selected {
-  border-color: #ffffff;
-  box-shadow: 0 0 7px rgba(255, 255, 255, 0.45);
+    border-color: #ffffff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
 }
 
+
+/* =========================================
+   CUSTOM COLOR PICKER
+   ========================================= */
+
+.alg-picker-box {
+    spacing: 12px;
+    padding: 5px 0 3px;
+}
+
+.alg-color-preview {
+    min-height: 32px;
+    border-radius: 7px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.alg-channel-row {
+    spacing: 5px;
+}
+
+.alg-channel-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.alg-channel-slider {
+    min-height: 18px;
+}
+
+
+/* =========================================
+   HEX INPUT
+   ========================================= */
+
+.alg-hex-row {
+    spacing: 10px;
+    min-height: 34px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.alg-hex-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.7);
+    min-width: 32px;
+}
+
+.alg-hex-entry {
+    min-height: 30px;
+    padding: 3px 9px;
+
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    background-color: rgba(255, 255, 255, 0.07);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.alg-hex-entry:focus {
+    border-color: #3584e4;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================================
+   APPLY BUTTON
+   ========================================= */
+
+.alg-apply-button {
+    min-height: 34px;
+
+    border-radius: 7px;
+
+    background-color: #3584e4;
+    color: white;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    padding: 5px 10px;
+
+    transition-duration: 120ms;
+}
+
+.alg-apply-button:hover {
+    background-color: #4695f5;
+}
+
+.alg-apply-button:active {
+    background-color: #2467b5;
+}
+
+
+/* =========================================
+   BRIGHTNESS
+   ========================================= */
+
 .alg-slider-box {
-  spacing: 7px;
-  padding: 3px 0;
+    spacing: 9px;
+    padding: 5px 0;
 }
 
 .alg-slider-label {
-  font-size: 11px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.72);
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.78);
 }
 
 .alg-slider {
-  width: 190px;
+    min-height: 18px;
 }
